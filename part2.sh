@@ -1,4 +1,3 @@
-#!/bin/bash
 mkdir -p ~/lab0
 cd ~/lab0
 
